@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨 Riesgos en Proyectos de Software</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="particles-container" id="particles-container"></div>
+    
+    <header>
+        <button class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </button>
+        <h1>🚨 Riesgos en el Desarrollo de Proyectos de Software</h1>
+        <p class="tagline">Domina los riesgos antes de que te dominen a ti</p>
+        <div class="header-animation">
+            <div class="floating-icon"><i class="fas fa-bug"></i></div>
+            <div class="floating-icon"><i class="fas fa-clock"></i></div>
+            <div class="floating-icon"><i class="fas fa-comments"></i></div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introduccion" class="nav-link active"><i class="fas fa-home"></i> Introducción</a></li>
+            <li><a href="#tecnico" class="nav-link"><i class="fas fa-code"></i> Riesgos Técnicos</a></li>
+            <li><a href="#gestion" class="nav-link"><i class="fas fa-tasks"></i> Riesgos de Gestión</a></li>
+            <li><a href="#comunicacion" class="nav-link"><i class="fas fa-comments"></i> Riesgos de Comunicación</a></li>
+            <li><a href="#quiz" class="nav-link"><i class="fas fa-gamepad"></i> Quiz Interactivo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="introduccion" class="section-card">
+            <h2><i class="fas fa-rocket"></i> ¡Bienvenidos al Mundo de los Riesgos!</h2>
+            <div class="student-section">
+                <h3><span class="student-tag">Kaliler Brown</span> Presentación del Tema</h3>
+                
+                <div class="interactive-element" onclick="toggleContent(this)">
+                    <div class="element-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>¿Qué es un riesgo en desarrollo de software?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="element-content">
+                        <p>Es cualquier factor que podría impedir que cumplamos nuestros objetivos: entregar a tiempo, dentro del presupuesto y con la calidad esperada.</p>
+                        <div class="metaphor">
+                            <i class="fas fa-umbrella"></i>
+                            <p>Gestionar riesgos es como llevar un paraguas: no evita la lluvia, pero te mantiene seco cuando llega la tormenta.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                        <div class="stat-value">45%</div>
+                        <div class="stat-label">Proyectos se retrasan</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-money-bill-wave"></i></div>
+                        <div class="stat-value">65%</div>
+                        <div class="stat-label">Exceden el presupuesto</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-bug"></i></div>
+                        <div class="stat-value">30%</div>
+                        <div class="stat-label">Fallan por problemas técnicos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnico" class="section-card">
+            <h2><i class="fas fa-laptop-code"></i> Riesgos Técnicos</h2>
+            <div class="student-section">
+                <h3><span class="student-tag">Abimael Delgado</span> Cuando la Tecnología Juega en Contra</h3>
+                
+                <div class="risk-gallery">
+                    <div class="risk-card" onclick="flipCard(this)">
+                        <div class="risk-card-inner">
+                            <div class="risk-card-front">
+                                <div class="risk-icon"><i class="fas fa-tools"></i></div>
+                                <h4>Tecnología Inadecuada</h4>
+                                <p>¿Elegiste la herramienta equivocada?</p>
+                            </div>
+                            <div class="risk-card-back">
+                                <h4>🚨 Problema</h4>
+                                <p>Usar un framework nuevo sin experiencia</p>
+                                <h4>💡 Solución</h4>
+                                <p>Investigar y hacer prototipos pequeños primero</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="risk-card" onclick="flipCard(this)">
+                        <div class="risk-card-inner">
+                            <div class="risk-card-front">
+                                <div class="risk-icon"><i class="fas fa-spider"></i></div>
+                                <h4>Complejidad Excesiva</h4>
+                                <p>¿Te complicaste demasiado?</p>
+                            </div>
+                            <div class="risk-card-back">
+                                <h4>🚨 Problema</h4>
+                                <p>Intentar implementar funcionalidades muy complejas</p>
+                                <h4>💡 Solución</h4>
+                                <p>Dividir en partes pequeñas (método agile)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="risk-card" onclick="flipCard(this)">
+                        <div class="risk-card-inner">
+                            <div class="risk-card-front">
+                                <div class="risk-icon"><i class="fas fa-puzzle-piece"></i></div>
+                                <h4>Integración Problemática</h4>
+                                <p>¿Las piezas no encajan?</p>
+                            </div>
+                            <div class="risk-card-back">
+                                <h4>🚨 Problema</h4>
+                                <p>Partes del sistema no funcionan bien juntas</p>
+                                <h4>💡 Solución</h4>
+                                <p>Integrar frecuentemente y hacer pruebas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="toolkit">
+                    <h4><i class="fas fa-toolbox"></i> Kit de Supervivencia Técnica</h4>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Pruebas constantes (unitarias, integración)</li>
+                        <li><i class="fas fa-check-circle"></i> Control de versiones (Git)</li>
+                        <li><i class="fas fa-check-circle"></i> Documentación clara</li>
+                        <li><i class="fas fa-check-circle"></i> Revisiones de código</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="gestion" class="section-card">
+            <h2><i class="fas fa-chart-line"></i> Riesgos de Gestión</h2>
+            <div class="student-section">
+                <h3><span class="student-tag">Pablo Sanchez</span> Cuando el Plan se Vuelve en Tu Contra</h3>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"><i class="fas fa-hourglass-start"></i></div>
+                        <div class="timeline-content">
+                            <h4>Estimaciones Irreales</h4>
+                            <p>"Esto lo hacemos en un fin de semana" → Resultado: 3 semanas después...</p>
+                            <div class="tip">💡 Consejo: Usa datos históricos y añade buffers</div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"><i class="fas fa-expand-arrows-alt"></i></div>
+                        <div class="timeline-content">
+                            <h4>Scope Creep</h4>
+                            <p>"Oye, ¿y si añadimos esta funcionalidad extra?" → Proyecto infinito</p>
+                            <div class="tip">💡 Consejo: Define alcance claro y gestiona cambios</div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"><i class="fas fa-users"></i></div>
+                        <div class="timeline-content">
+                            <h4>Falta de Recursos</h4>
+                            <p>"Somos 3 personas para un proyecto de 10" → Burnout asegurado</p>
+                            <div class="tip">💡 Consejo: Planifica recursos y ten plan B</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="progress-container">
+                    <h4><i class="fas fa-tachometer-alt"></i> Nivel de Riesgo de Tu Proyecto</h4>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="risk-progress"></div>
+                    </div>
+                    <button class="btn" onclick="increaseRisk()">¡Ay! Apareció un Riesgo</button>
+                    <button class="btn" onclick="decreaseRisk()">¡Sí! Mitigué un Riesgo</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="comunicacion" class="section-card">
+            <h2><i class="fas fa-comments"></i> Riesgos de Comunicación</h2>
+            <div class="student-section">
+                <h3><span class="student-tag">Kaliler Brown (el goat)</span> Cuando lo que se Dice no es lo que se Entiende</h3>
+                
+                <div class="chat-simulation">
+                    <div class="chat-message left">
+                        <div class="message-avatar">👨‍💻</div>
+                        <div class="message-content">
+                            <p>¿La funcionalidad de login ya está lista?</p>
+                        </div>
+                    </div>
+                    <div class="chat-message right">
+                        <div class="message-avatar">👩‍💻</div>
+                        <div class="message-content">
+                            <p>Sí, ya está. Solo falta lo de la seguridad.</p>
+                        </div>
+                    </div>
+                    <div class="chat-message left">
+                        <div class="message-avatar">👨‍💻</div>
+                        <div class="message-content">
+                            <p>¿O sea que no está lista? ¡La presentación es mañana!</p>
+                        </div>
+                    </div>
+                    <div class="chat-conclusion">
+                        <p><strong>Moraleja:</strong> Sin comunicación clara, el desastre está garantizado</p>
+                    </div>
+                </div>
+
+                <div class="communication-tips">
+                    <h4><i class="fas fa-lightbulb"></i> Tips de Comunicación Asertiva</h4>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <i class="fas fa-users"></i>
+                            <h5>Reuniones Efectivas</h5>
+                            <p>Stand-ups diarios de 15 min</p>
+                        </div>
+                        <div class="tip-card">
+                            <i class="fas fa-sticky-note"></i>
+                            <h5>Documenta Acuerdos</h5>
+                            <p>Lo que no está escrito, no existe</p>
+                        </div>
+                        <div class="tip-card">
+                            <i class="fas fa-check-double"></i>
+                            <h5>Retroalimentación</h5>
+                            <p>Demostraciones frecuentes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="quiz" class="section-card">
+    <h2><i class="fas fa-gamepad"></i> Quiz: ¿Eres un Cazador de Riesgos?</h2>
+    <div class="quiz-container">
+        <div class="quiz-progress">
+            <div class="progress-step active">1</div>
+            <div class="progress-step">2</div>
+            <div class="progress-step">3</div>
+            <div class="progress-step">4</div>
+            <div class="progress-step">5</div>
+        </div>
+        
+        <div class="quiz-content">
+            <div class="quiz-question">
+                <h3 id="question-text">¿Qué tipo de riesgo representa elegir una tecnología nueva sin experiencia previa?</h3>
+            </div>
+            
+            <div class="quiz-options" id="quiz-options">
+                <div class="option" onclick="selectOption(this, 0)">
+                    <span class="option-text">Riesgo técnico</span>
+                </div>
+                <div class="option" onclick="selectOption(this, 1)">
+                    <span class="option-text">Riesgo de gestión</span>
+                </div>
+                <div class="option" onclick="selectOption(this, 2)">
+                    <span class="option-text">Riesgo de comunicación</span>
+                </div>
+            </div>
+            
+            <div class="quiz-feedback" id="quiz-feedback"></div>
+            
+            <div class="quiz-actions">
+                <button class="btn" onclick="checkAnswer()">Verificar Respuesta</button>
+                <button class="btn btn-primary" onclick="nextQuestion()" id="next-btn" style="display:none;">Siguiente Pregunta</button>
+            </div>
+
+            <div class="quiz-score">
+                <p>Puntuación: <span id="score">0</span>/5</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section id="conclusion" class="section-card">
+            <h2><i class="fas fa-trophy"></i> ¡Conviértete en un Héroe de los Proyectos!</h2>
+            <div class="student-section">
+                <h3> Resumen y Recomendaciones Finales</h3>
+                
+                <div class="key-takeaways">
+                    <div class="takeaway-card">
+                        <i class="fas fa-binoculars"></i>
+                        <h4>Identifica Temprano</h4>
+                        <p>Es más barato prevenir que solucionar</p>
+                    </div>
+                    <div class="takeaway-card">
+                        <i class="fas fa-comments"></i>
+                        <h4>Comunica Siempre</h4>
+                        <p>Habla claro, escucha activamente</p>
+                    </div>
+                    <div class="takeaway-card">
+                        <i class="fas fa-sync-alt"></i>
+                        <h4>Sé Flexible</h4>
+                        <p>Los planes perfectos no existen</p>
+                    </div>
+                </div>
+
+                <div class="final-challenge">
+                    <h4><i class="fas fa-flag-checkered"></i> Tu Misión</h4>
+                    <p>En tu próximo proyecto, reúne a tu equipo y dedica 30 minutos a identificar posibles riesgos usando lo que aprendiste hoy.</p>
+                    <button class="btn btn-primary" onclick="startMission()">¡Acepto el Desafío!</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4><i class="fas fa-graduation-cap"></i> Creado por el grupo 1 (lo hizo todo solo 1)</h4>
+                <p>Porque sabemos lo que es sufrir con proyectos a última hora</p>
+            </div>
+            <div class="footer-section">
+                <h4><i class="fas fa-share-alt"></i> Comparte el Conocimiento</h4>
+                <div class="social-buttons">
+                    <button class="social-btn"><i class="fab fa-whatsapp"></i></button>
+                    <button class="social-btn"><i class="fab fa-telegram"></i></button>
+                    <button class="social-btn"><i class="fab fa-discord"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> Hecho por mi no por la Intelicia Artificial </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
